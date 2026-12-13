@@ -1,0 +1,1 @@
+# Algorytmy_ewolucyjne_Problem_optymalizacyjny_2D
